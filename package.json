@@ -1,0 +1,19 @@
+{
+  "name": "edu-sign-manager",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "wp-scripts start",
+    "build": "wp-scripts build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@wordpress/babel-preset-default": "^8.37.0",
+    "@wordpress/scripts": "^31.2.0"
+  }
+}

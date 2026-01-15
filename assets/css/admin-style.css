@@ -1,0 +1,182 @@
+/* Контейнер для всей страницы под заголовком */
+#esm-layout {
+    display: flex;
+    gap: 20px;
+    margin-top: 10px;
+    align-items: flex-start;
+}
+
+/* Сайдбар - Проводник */
+.esm-sidebar {
+    width: 200px;
+    min-width: 200px;
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+    box-shadow: 0 1px 1px rgba(0,0,0,.04);
+}
+
+.esm-sidebar-header {
+    padding: 10px 15px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8f9fa;
+}
+
+.esm-sidebar-header h3 {
+    margin: 0;
+    font-size: 13px;
+    text-transform: uppercase;
+    color: #50575e;
+}
+
+.esm-cat-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.esm-cat-list li {
+    margin: 0;
+    border-bottom: 1px solid #f0f0f1;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.esm-cat-list li:last-child { border-bottom: none; }
+
+.esm-cat-list li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    flex-grow: 1;
+    text-decoration: none;
+    color: #2c3338;
+    font-size: 13px;
+}
+
+.esm-cat-list li:hover { background: #f6f7f7; }
+.esm-cat-list li a .dashicons { color: #8c8f94; font-size: 18px; }
+
+/* Кнопка удаления в сайдбаре */
+.esm-cat-actions {
+    position: absolute;
+    right: 5px;
+    display: none;
+}
+.esm-cat-list li:hover .esm-cat-actions { display: block; }
+.esm-btn-del {
+    color: #d63638;
+    cursor: pointer;
+    padding: 5px;
+    font-weight: bold;
+}
+
+/* Фикс для фильтров WordPress */
+#posts-filter {
+    flex-grow: 1;
+    min-width: 0; /* Важно для flex-контейнеров */
+}
+
+/* Оформление кнопки "Добавить документ" */
+.page-title-action.esm-upload-btn {
+    display: inline-block;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background: #2271b1 !important;
+    color: #fff !important;
+    border-color: #2271b1 !important;
+    margin-left: 10px;
+    vertical-align: middle;
+}
+
+.page-title-action.esm-upload-btn:hover {
+    background: #135e96 !important;
+}
+
+/* Модальное окно */
+#esm-modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    z-index: 999999;
+}
+
+.esm-modal {
+    position: absolute;
+    top: 15%;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #fff;
+    width: 550px;
+    padding: 25px;
+    border-radius: 4px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.edu-progress-item {
+    margin-top: 10px;
+    padding: 8px;
+    background: #f6f7f7;
+    border-left: 4px solid #2271b1;
+    font-size: 12px;
+}
+
+/* Контейнер строки в сайдбаре */
+.esm-cat-list li {
+    margin: 0;
+    border-bottom: 1px solid #f0f0f1;
+    display: flex;
+    align-items: center;
+    position: relative; /* Обязательно для позиционирования крестика */
+}
+
+/* Ссылка (текст папки) */
+.esm-cat-list li a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 35px 10px 15px; /* Увеличиваем правый отступ, чтобы текст не налезал на крестик */
+    flex-grow: 1;
+    text-decoration: none;
+    color: #2271b1;
+    font-size: 13px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Контейнер для кнопок действий (крестика) */
+.esm-cat-actions {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: none; /* Скрыт по умолчанию */
+    z-index: 2;
+}
+
+.esm-cat-list li:hover .esm-cat-actions {
+    display: block; /* Показываем при наведении на строку */
+}
+
+.esm-btn-del {
+    color: #d63638;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    line-height: 1;
+    padding: 2px 5px;
+}
+
+.esm-btn-del:hover {
+    color: #a00;
+}
